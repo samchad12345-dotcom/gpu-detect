@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python bytecode from the Linux helper script
+__pycache__/
+*.pyc
+
+# Local server / test output
+*.log
+node_modules/

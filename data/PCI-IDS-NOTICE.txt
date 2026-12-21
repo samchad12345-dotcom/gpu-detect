@@ -1,0 +1,26 @@
+#
+#	List of PCI IDs
+#
+#	Version: 2026.12.20
+#	Date:    2026-12-20 03:15:02
+#
+#	Maintained by Albert Pool, Martin Mares, and other volunteers from
+#	the PCI ID Project at https://pci-ids.ucw.cz/.
+#
+#	New data are always welcome, especially if they are accurate. If you have
+#	anything to contribute, please follow the instructions at the web site.
+#
+#	This file can be distributed under either the GNU General Public License
+#	(version 2 or higher) or the 3-clause BSD License.
+#
+#	The database is a compilation of factual data, and as such the copyright
+#	only covers the aggregation and formatting. The copyright is held by
+#	Martin Mares and Albert Pool.
+#
+# Vendors, devices and subsystems. Please keep sorted.
+# Syntax:
+# vendor  vendor_name
+#	device  device_name				<-- single tab
+#		subvendor subdevice  subsystem_name	<-- two tabs
+
+Subset: device entries for vendors 8086 (Intel), 10de (NVIDIA) and 1002 (AMD), extracted unchanged from pci.ids version 2026.12.20 for rentgpucom.com Test your GPU. Used under the 3-clause BSD License option.
